@@ -1,0 +1,16 @@
+---
+// src/pages/index.astro
+import VueCounter from '../components/VueCounter.vue'
+import { ReactCounter } from '../components/ReactCounter.tsx'
+import SvelteCounter from '../components/SvelteCounter.svelte'
+---
+
+<html lang="ja">
+  <head><meta charset="UTF-8" /><title>Multi FW</title></head>
+  <body>
+    <h1>マルチフレームワーク</h1>
+    <VueCounter client:load />
+    <ReactCounter client:load />
+    <SvelteCounter client:load />
+  </body>
+</html>
